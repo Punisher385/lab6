@@ -1,0 +1,142 @@
+[
+  {
+    "model": "shop.product",
+    "pk": 1,
+    "fields": {
+      "name": "Футболка Basic",
+      "description": "Класична чорна футболка з бавовни",
+      "price": 399.00,
+      "size": "M",
+      "color": "Чорний",
+      "in_stock": true,
+      "category": "Чоловічий одяг",
+      "created_at": "2025-09-12T10:00:00Z"
+    }
+  },
+  {
+    "model": "shop.product",
+    "pk": 2,
+    "fields": {
+      "name": "Джинси Slim Fit",
+      "description": "Сині джинси середньої посадки",
+      "price": 1199.00,
+      "size": "L",
+      "color": "Синій",
+      "in_stock": true,
+      "category": "Чоловічий одяг",
+      "created_at": "2025-09-12T10:05:00Z"
+    }
+  },
+  {
+    "model": "shop.product",
+    "pk": 3,
+    "fields": {
+      "name": "Сукня Summer",
+      "description": "Легка літня сукня в квітковий принт",
+      "price": 899.00,
+      "size": "S",
+      "color": "Червоний",
+      "in_stock": true,
+      "category": "Жіночий одяг",
+      "created_at": "2025-09-12T10:10:00Z"
+    }
+  },
+  {
+    "model": "shop.product",
+    "pk": 4,
+    "fields": {
+      "name": "Куртка Denim",
+      "description": "Джинсова куртка оверсайз",
+      "price": 1599.00,
+      "size": "M",
+      "color": "Блакитний",
+      "in_stock": true,
+      "category": "Жіночий одяг",
+      "created_at": "2025-09-12T10:15:00Z"
+    }
+  },
+  {
+    "model": "shop.product",
+    "pk": 5,
+    "fields": {
+      "name": "Кросівки SportX",
+      "description": "Білі спортивні кросівки",
+      "price": 2499.00,
+      "size": "42",
+      "color": "Білий",
+      "in_stock": true,
+      "category": "Взуття",
+      "created_at": "2025-09-12T10:20:00Z"
+    }
+  },
+  {
+    "model": "shop.product",
+    "pk": 6,
+    "fields": {
+      "name": "Сорочка Classic",
+      "description": "Біла сорочка з довгим рукавом",
+      "price": 699.00,
+      "size": "M",
+      "color": "Білий",
+      "in_stock": true,
+      "category": "Чоловічий одяг",
+      "created_at": "2025-09-12T10:25:00Z"
+    }
+  },
+  {
+    "model": "shop.product",
+    "pk": 7,
+    "fields": {
+      "name": "Шорти Casual",
+      "description": "Сірі шорти з бавовни",
+      "price": 499.00,
+      "size": "L",
+      "color": "Сірий",
+      "in_stock": true,
+      "category": "Чоловічий одяг",
+      "created_at": "2025-09-12T10:30:00Z"
+    }
+  },
+  {
+    "model": "shop.product",
+    "pk": 8,
+    "fields": {
+      "name": "Кофта Warm",
+      "description": "Теплий світшот для осені",
+      "price": 799.00,
+      "size": "XL",
+      "color": "Зелений",
+      "in_stock": true,
+      "category": "Жіночий одяг",
+      "created_at": "2025-09-12T10:35:00Z"
+    }
+  },
+  {
+    "model": "shop.product",
+    "pk": 9,
+    "fields": {
+      "name": "Дитяча футболка",
+      "description": "Футболка з мультяшним принтом",
+      "price": 299.00,
+      "size": "XS",
+      "color": "Жовтий",
+      "in_stock": true,
+      "category": "Дитячий одяг",
+      "created_at": "2025-09-12T10:40:00Z"
+    }
+  },
+  {
+    "model": "shop.product",
+    "pk": 10,
+    "fields": {
+      "name": "Капелюх Summer",
+      "description": "Солом’яний капелюх від сонця",
+      "price": 349.00,
+      "size": "One size",
+      "color": "Бежевий",
+      "in_stock": true,
+      "category": "Аксесуари",
+      "created_at": "2025-09-12T10:45:00Z"
+    }
+  }
+]
