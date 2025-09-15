@@ -9,4 +9,5 @@ urlpatterns = [
     path("women/", views.women, name="women"),
     path("kids/", views.kids, name="kids"),
     path("about/", views.about, name="about"),
-]
+path("", include("lab6.urls")),  # головна сторінка
+    path("products/", include("shop.urls")),  # товари
